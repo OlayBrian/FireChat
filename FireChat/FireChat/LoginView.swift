@@ -18,8 +18,7 @@ struct LoginView: View {
         VStack {
             Text("Welcome!").font(.largeTitle)
             Text("App Created By Brian Ribeiro")
-            Text("")
-
+            
             // Email + password fields
             VStack {
                 TextField("Email", text: $email)
